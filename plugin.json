@@ -1,0 +1,17 @@
+{
+  "name": "aut-regex-pattern-builder-tester",
+  "displayName": "Writing Maintainable Regular Expressions Without ReDoS Vulnerabilities (Viết biểu thức chính quy (Regex) dễ bảo trì và an toàn trước lỗ hổng ReDoS)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/aut-regex-pattern-builder-tester",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Writing Maintainable Regular Expressions Without ReDoS Vulnerabilities | Viết biểu thức chính quy (Regex) dễ bảo trì và an toàn trước lỗ hổng ReDoS - Xây dựng biểu thức chính quy dễ",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply aut-regex-pattern-builder-tester (Viết biểu thức chính quy (Regex) dễ bảo trì và an toàn trước lỗ hổng ReDoS) to my current task",
+    "Validate inputs and checklist for aut-regex-pattern-builder-tester"
+  ]
+}
